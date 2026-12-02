@@ -9,4 +9,4 @@ Para a identidade visual do meu portfólio, escolhi as cores verde e branco. O v
 Acredito que aprender coisas novas, enfrentar desafios e buscar conhecimento são passos importantes para construir um bom futuro. Por isso, este espaço também representa minhas ideias, meus objetivos e minha vontade de continuar evoluindo, tanto pessoalmente quanto profissionalmente.
 
 Seja bem-vindo ao meu portfólio! Aqui você poderá conhecer um pouco da minha história, dos meus trabalhos e do que pretendo conquistar no futuro.
-link:Abrir / baixar o site — Portfólio Noah⁠
+link doportifolio: https://headless-rvqcqnijrqu-0000785578-140a.wix-site-host.com?utm_source=chatgpt.com⁠
